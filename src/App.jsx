@@ -331,7 +331,7 @@ async function callAI(messages, system, maxTokens = 1000) {
   if (cleaned.length === 0) cleaned = [{ role: "user", content: "Merhaba" }];
 
   const body = {
-    model: "claude-sonnet-4-20250514",
+    model: "claude-sonnet-4-6",
     max_tokens: maxTokens,
     messages: cleaned,
   };
@@ -370,7 +370,7 @@ async function callAIVision(base64, mediaType, prompt, maxTokens = 1000) {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
-      model: "claude-sonnet-4-20250514",
+      model: "claude-sonnet-4-6",
       max_tokens: maxTokens,
       messages: [{
         role: "user",
